@@ -51,6 +51,16 @@ The immediate enterprise priority is **cryptographic resilience and governed PQC
 5. Deutsche Bundesbank, [G7 Quantum Technologies Working Group](https://www.bundesbank.de/en/tasks/financial-and-monetary-system/international-cooperation/g7/g7-quantum-technologies-working-group).
 6. Banque de France, [G7 central banks publish reference report on quantum technologies](https://www.banque-france.fr/en/press-release/g7-central-banks-publish-first-reference-report-quantum-technologies-and-their-implications).
 
+## Logic Drift governance and the Five Pillars
+
+Neelkanth also addresses **Logic Drift**: the gradual divergence between policy, process, human interpretation and machine interpretation. Unchecked divergence can accumulate into a **Logic Drift Tax** through rework, audit exceptions, remediation, service disruption and institutional knowledge loss.
+
+The companion module defines three core principles—**#MehendiPrinciple** (human accountability), **#LongewalaDoctrine** (lean, proportionate governance structures) and **#GumnamKuheliPrinciple** (institutional memory preservation)—and the **Five Pillars of Neelkanth**: user engagement, precision/action, cognitive depth, seamless experience and human-in-the-loop trust.
+
+Read the full [Logic Drift, Core Principles and Five Pillars reference](docs/logic-drift-and-five-pillars.md) for the problem statement, operating lifecycle, proposed functional roles, validation measures, resilience discipline, scenarios and presentation-ready narrative.
+
+**Claims boundary:** the 1:6 governance span, sub-five-minute detection and other numeric measures are design hypotheses or candidate targets unless a specific, scoped test or deployment record demonstrates otherwise. The principles and role names do not imply production implementation, certification or regulatory endorsement.
+
 ## V5 governance architecture
 
 The framework connects accountable authority, approved policy, asset visibility, risk prioritisation, controlled change, human authorisation, verification and evidence.
