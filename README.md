@@ -1,5 +1,7 @@
 # 🌐 Neelkanth Quantum Governance
 
+<a href="https://lounge.ai/@dipankar1055-sketch"><img src="https://lounge.ai/api/badge/dipankar1055-sketch" alt="Dipankar Kundu on AI Lounge" height="28"></a>
+
 **Version:** 5.0.0  
 **Focus:** Enterprise Quantum Readiness • Cryptographic Resilience • Post-Quantum Cryptography (PQC) Migration Governance • Accountable Technology Controls
 
